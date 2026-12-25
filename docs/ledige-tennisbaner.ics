@@ -61,11 +61,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261225T063000
 DTEND;TZID=Europe/Copenhagen:20261225T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261225T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -74,25 +74,25 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261225T090000
 DTEND;TZID=Europe/Copenhagen:20261225T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261225T0900-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ledig bane
-DTSTART;TZID=Europe/Copenhagen:20261225T140000
+DTSTART;TZID=Europe/Copenhagen:20261225T150000
 DTEND;TZID=Europe/Copenhagen:20261225T230000
-DTSTAMP:20261224T211922Z
-UID:20261225T1400-2300@tennisbane-agent
-DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 14:00\, 14:30
- \, 15:00\, 15:30\, 16:00\, 16:30\, 17:00\, 17:30\, 18:00\, 18:30\, 19:00\,
-  19:30\, 20:00\, 20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her: https://r
- undforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+DTSTAMP:20261225T023729Z
+UID:20261225T1500-2300@tennisbane-agent
+DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 15:00\, 15:30
+ \, 16:00\, 16:30\, 17:00\, 17:30\, 18:00\, 18:30\, 19:00\, 19:30\, 20:00\,
+  20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her: https://rundforbi.halbook
+ ing.dk/newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -101,11 +101,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261226T063000
 DTEND;TZID=Europe/Copenhagen:20261226T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261226T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -114,12 +114,12 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261226T180000
 DTEND;TZID=Europe/Copenhagen:20261226T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261226T1800-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 18:00\, 18:30
  \, 19:00\, 19:30\, 20:00\, 20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her:
-  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.
- 2026 22:19
+  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.
+ 2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -128,11 +128,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261227T063000
 DTEND;TZID=Europe/Copenhagen:20261227T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261227T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -141,11 +141,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261227T173000
 DTEND;TZID=Europe/Copenhagen:20261227T183000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261227T1730-1830@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 17:30\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -154,11 +154,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261227T193000
 DTEND;TZID=Europe/Copenhagen:20261227T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261227T1930-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 19:30\, 20:00
  \, 20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her: https://rundforbi.halbo
- oking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ oking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -167,11 +167,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261228T063000
 DTEND;TZID=Europe/Copenhagen:20261228T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261228T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 09:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -180,11 +180,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261228T143000
 DTEND;TZID=Europe/Copenhagen:20261228T180000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261228T1430-1800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 14:30\, 15:00
  \, 15:30\, 16:00\, 16:30\, 17:00\n\nBook selv her: https://rundforbi.halbo
- oking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ oking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -193,11 +193,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261228T210000
 DTEND;TZID=Europe/Copenhagen:20261228T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261228T2100-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:00\, 21:30
  \, 22:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_ba
- ner.asp\nOpdateret: 24.12.2026 22:19
+ ner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -206,11 +206,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261229T063000
 DTEND;TZID=Europe/Copenhagen:20261229T090000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261229T0630-0900@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook
- /proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -219,11 +219,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261229T150000
 DTEND;TZID=Europe/Copenhagen:20261229T160000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261229T1500-1600@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 15:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -232,11 +232,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261230T063000
 DTEND;TZID=Europe/Copenhagen:20261230T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261230T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -245,12 +245,12 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261230T123000
 DTEND;TZID=Europe/Copenhagen:20261230T183000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261230T1230-1830@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \, 13:30\, 14:00\, 14:30\, 15:00\, 15:30\, 16:00\, 16:30\, 17:00\, 17:30\n
  \nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nO
- pdateret: 24.12.2026 22:19
+ pdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -259,11 +259,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261231T063000
 DTEND;TZID=Europe/Copenhagen:20261231T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261231T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 09:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -272,11 +272,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20261231T103000
 DTEND;TZID=Europe/Copenhagen:20261231T113000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20261231T1030-1130@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 10:30\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -285,11 +285,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270102T063000
 DTEND;TZID=Europe/Copenhagen:20270102T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270102T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -298,12 +298,12 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270102T170000
 DTEND;TZID=Europe/Copenhagen:20270102T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270102T1700-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 17:00\, 17:30
  \, 18:00\, 18:30\, 19:00\, 19:30\, 20:00\, 20:30\, 21:00\, 21:30\, 22:00\n
  \nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nO
- pdateret: 24.12.2026 22:19
+ pdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -312,11 +312,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270103T063000
 DTEND;TZID=Europe/Copenhagen:20270103T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270103T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 09:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -325,11 +325,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270103T110000
 DTEND;TZID=Europe/Copenhagen:20270103T120000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270103T1100-1200@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 11:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -338,11 +338,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270103T140000
 DTEND;TZID=Europe/Copenhagen:20270103T160000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270103T1400-1600@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 14:00\, 14:30
  \, 15:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_ba
- ner.asp\nOpdateret: 24.12.2026 22:19
+ ner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -351,11 +351,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270103T163000
 DTEND;TZID=Europe/Copenhagen:20270103T190000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270103T1630-1900@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 16:30\, 17:00
  \, 17:30\, 18:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook
- /proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -364,11 +364,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270103T200000
 DTEND;TZID=Europe/Copenhagen:20270103T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270103T2000-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 20:00\, 20:30
  \, 21:00\, 21:30\, 22:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -377,11 +377,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270104T063000
 DTEND;TZID=Europe/Copenhagen:20270104T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270104T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 08:30\, 09:00\n\nBook selv her: https://rundforbi.halbo
- oking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ oking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -390,11 +390,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270104T123000
 DTEND;TZID=Europe/Copenhagen:20270104T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270104T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -403,11 +403,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270104T220000
 DTEND;TZID=Europe/Copenhagen:20270104T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270104T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -416,11 +416,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270105T063000
 DTEND;TZID=Europe/Copenhagen:20270105T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270105T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -429,11 +429,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270105T123000
 DTEND;TZID=Europe/Copenhagen:20270105T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270105T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -442,11 +442,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270105T220000
 DTEND;TZID=Europe/Copenhagen:20270105T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270105T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -455,11 +455,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270106T063000
 DTEND;TZID=Europe/Copenhagen:20270106T090000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270106T0630-0900@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook
- /proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -468,11 +468,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270106T093000
 DTEND;TZID=Europe/Copenhagen:20270106T103000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270106T0930-1030@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:30\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -481,11 +481,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270107T090000
 DTEND;TZID=Europe/Copenhagen:20270107T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270107T0900-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -494,11 +494,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270107T130000
 DTEND;TZID=Europe/Copenhagen:20270107T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270107T1300-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 13:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -507,11 +507,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270107T213000
 DTEND;TZID=Europe/Copenhagen:20270107T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270107T2130-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:30\, 22:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -520,11 +520,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270108T063000
 DTEND;TZID=Europe/Copenhagen:20270108T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270108T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -533,11 +533,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270108T123000
 DTEND;TZID=Europe/Copenhagen:20270108T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270108T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -546,11 +546,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270109T063000
 DTEND;TZID=Europe/Copenhagen:20270109T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270109T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -559,12 +559,12 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270109T180000
 DTEND;TZID=Europe/Copenhagen:20270109T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270109T1800-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 18:00\, 18:30
  \, 19:00\, 19:30\, 20:00\, 20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her:
-  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.
- 2026 22:19
+  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.
+ 2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -573,11 +573,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270110T063000
 DTEND;TZID=Europe/Copenhagen:20270110T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270110T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -586,11 +586,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270110T210000
 DTEND;TZID=Europe/Copenhagen:20270110T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270110T2100-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:00\, 21:30
  \, 22:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_ba
- ner.asp\nOpdateret: 24.12.2026 22:19
+ ner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -599,11 +599,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270111T063000
 DTEND;TZID=Europe/Copenhagen:20270111T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270111T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 09:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -612,11 +612,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270111T220000
 DTEND;TZID=Europe/Copenhagen:20270111T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270111T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -625,11 +625,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270112T063000
 DTEND;TZID=Europe/Copenhagen:20270112T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270112T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -638,11 +638,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270112T123000
 DTEND;TZID=Europe/Copenhagen:20270112T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270112T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -651,11 +651,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270112T220000
 DTEND;TZID=Europe/Copenhagen:20270112T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270112T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -664,11 +664,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270113T063000
 DTEND;TZID=Europe/Copenhagen:20270113T090000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270113T0630-0900@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook
- /proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -677,11 +677,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270113T093000
 DTEND;TZID=Europe/Copenhagen:20270113T103000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270113T0930-1030@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:30\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -690,11 +690,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270114T090000
 DTEND;TZID=Europe/Copenhagen:20270114T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270114T0900-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -703,11 +703,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270114T130000
 DTEND;TZID=Europe/Copenhagen:20270114T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270114T1300-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 13:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -716,11 +716,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270114T213000
 DTEND;TZID=Europe/Copenhagen:20270114T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270114T2130-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:30\, 22:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -729,11 +729,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270115T063000
 DTEND;TZID=Europe/Copenhagen:20270115T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270115T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -742,11 +742,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270115T123000
 DTEND;TZID=Europe/Copenhagen:20270115T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270115T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -755,11 +755,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270116T063000
 DTEND;TZID=Europe/Copenhagen:20270116T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270116T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -768,12 +768,12 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270116T180000
 DTEND;TZID=Europe/Copenhagen:20270116T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270116T1800-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 18:00\, 18:30
  \, 19:00\, 19:30\, 20:00\, 20:30\, 21:00\, 21:30\, 22:00\n\nBook selv her:
-  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 24.12.
- 2026 22:19
+  https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdateret: 25.12.
+ 2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -782,11 +782,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270117T063000
 DTEND;TZID=Europe/Copenhagen:20270117T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270117T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -795,11 +795,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270117T210000
 DTEND;TZID=Europe/Copenhagen:20270117T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270117T2100-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:00\, 21:30
  \, 22:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_ba
- ner.asp\nOpdateret: 24.12.2026 22:19
+ ner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -808,11 +808,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270118T063000
 DTEND;TZID=Europe/Copenhagen:20270118T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270118T0630-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\, 09:00\n\nBook selv her: https://rundforbi.halbooking.dk
- /newlook/proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /newlook/proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -821,11 +821,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270118T123000
 DTEND;TZID=Europe/Copenhagen:20270118T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270118T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -834,11 +834,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270118T220000
 DTEND;TZID=Europe/Copenhagen:20270118T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270118T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -847,11 +847,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270119T063000
 DTEND;TZID=Europe/Copenhagen:20270119T080000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270119T0630-0800@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -860,11 +860,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270119T123000
 DTEND;TZID=Europe/Copenhagen:20270119T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270119T1230-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 12:30\, 13:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -873,11 +873,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270119T220000
 DTEND;TZID=Europe/Copenhagen:20270119T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270119T2200-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 22:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -886,11 +886,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270120T063000
 DTEND;TZID=Europe/Copenhagen:20270120T090000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270120T0630-0900@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 06:30\, 07:00
  \, 07:30\, 08:00\n\nBook selv her: https://rundforbi.halbooking.dk/newlook
- /proc_baner.asp\nOpdateret: 24.12.2026 22:19
+ /proc_baner.asp\nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -899,11 +899,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270120T093000
 DTEND;TZID=Europe/Copenhagen:20270120T103000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270120T0930-1030@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:30\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -912,11 +912,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270121T090000
 DTEND;TZID=Europe/Copenhagen:20270121T100000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270121T0900-1000@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 09:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -925,11 +925,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270121T130000
 DTEND;TZID=Europe/Copenhagen:20270121T140000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270121T1300-1400@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 13:00\n\nBook
   selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp\nOpdater
- et: 24.12.2026 22:19
+ et: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
@@ -938,11 +938,11 @@ BEGIN:VEVENT
 SUMMARY:Ledig bane
 DTSTART;TZID=Europe/Copenhagen:20270121T213000
 DTEND;TZID=Europe/Copenhagen:20270121T230000
-DTSTAMP:20261224T211922Z
+DTSTAMP:20261225T023729Z
 UID:20270121T2130-2300@tennisbane-agent
 DESCRIPTION:Rundforbi Tennishal\nMulige starttider (60 min): 21:30\, 22:00
  \n\nBook selv her: https://rundforbi.halbooking.dk/newlook/proc_baner.asp
- \nOpdateret: 24.12.2026 22:19
+ \nOpdateret: 25.12.2026 03:37
 LOCATION:Rundforbivej 140 B\, 2850 Nærum
 TRANSP:TRANSPARENT
 URL:https://rundforbi.halbooking.dk/newlook/proc_baner.asp
